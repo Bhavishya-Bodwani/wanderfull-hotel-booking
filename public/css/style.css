@@ -1,58 +1,128 @@
-.navbar{
-    height: 5rem;
-    background-color: white;
-}
-.fa-compass{
-    color: #fe424d;
-    font-size: 2rem;
-}
-.nav-link{
-   color: #222222 !important;
-}
-.f-info-links a{
-    text-decoration: none;
-    color:#222222;
-}
-
-.f-info-links a:hover{
-    text-decoration: underline;
-    color:#222222;
-}
-.f-info{
-    text-align: center;
-    height: 8rem;
-    background-color: #ebebeb;
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    font-optical-sizing: auto !important;
+    font-weight: weight !important;
+    font-style: normal !important;
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: space-evenly;
-}
-.f-info-links,.f-info-socials {
-    width: 100%;
-    vertical-align: middle;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
+    flex-direction: column;
+    min-height: 100vh;
+    }
 
-.f-info-socials i{
-    font-size: 1.5rem;
-    margin-right: 1rem;
-}
+    .container{
+        flex: 1;
+    }
+    .navbar{
+        height: 5rem;
+        background-color: white;
+    }
+    .fa-compass{
+        color: #fe424d;
+        font-size: 2rem;
+    }
+    .nav-link{
+    color: #222222 !important;
+    }
+    .f-info-links a{
+        text-decoration: none;
+        color:#222222;
+    }
 
-.f-info-brand{
-    display: flex;
-    align-self:center;
-}
-.card{
+    .f-info-links a:hover{
+        text-decoration: underline;
+        color:#222222;
+    }
+    .f-info{
+        text-align: center;
+        height: 8rem;
+        background-color: #ebebeb;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: space-evenly;
+        margin-top: 16rem;
+    }
+    .f-info-links,.f-info-socials {
+        width: 100%;
+        vertical-align: middle;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .f-info-socials i{
+        font-size: 1.5rem;
+        margin-right: 1rem;
+    }
+
+    .f-info-brand{
+        display: flex;
+        align-self:center;
+    }
+    .listing-card{
+        border: none !important;
+        margin-bottom:0.001rem;
+    }
+    .card-img-top{
+        border-radius: 1rem !important;
+        width: 100% !important;
+        object-fit:cover !important;
+        height: 300px;          /* adjust if needed */
+        border-radius: 15px;    /* smooth rounded corners */
+        border: none;
+        display: block;
+    }
+    .card {
     border: none !important;
-    margin-bottom:2rem;
-}
-.card-img-top{
-    border-radius: 1rem !important;
-    width: 100% !important;
-    object-fit:cover !important;
-}
-.card-body{
-    padding: 0 !important;
-}
+    box-shadow: none !important; /* removes Bootstrap shadow */
+    }
+    .card-body{
+        padding: 0 !important;
+    }
+    .card-text p{
+        font-weight: 400;
+    }
+    .listing-link{
+        text-decoration: none;
+    }
+
+    /* card effect */
+    .card-img-overlay{
+            opacity:0;
+    }
+    .card-img-overlay:hover{
+        opacity: 0.2;
+        background-color: white;
+    }
+
+    /* New Page */
+    .add-btn{
+        background-color:  #fe424d !important;
+        border: none !important;
+    }
+
+    /* edit page */
+    .edit-btn{
+        background-color: #fe424d !important;
+        border: none !important;
+    }
+
+    /* show page */
+    .show-img{
+        height: 40vh;
+    }
+
+    .btns{
+        display: flex;
+    }
+
+    .show-card{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+
+    /* Map */
+    #map { 
+        height: 500px;
+        width: 130%;
+    }
