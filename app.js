@@ -47,7 +47,7 @@
     const store= MongoStore.create({
         mongoUrl:dbUrl,
         crypto:{
-            secret=process.env.SECRET,
+            secret:process.env.SECRET,
         },
         touchAfter: 24 * 3600,
     })
@@ -80,12 +80,12 @@
     passport.serializeUser(User.serializeUser());
     passport.deserializeUser(User.deserializeUser());
 
-    app.use((req,res,next)=>{ // this is the middleware for our local flash
-        res.locals.succes= req.flash("success");
-        res.locals.err= req.flash("error");
-        res.locals.currUser= req.user;
-        next();
-    })
+   app.use((req,res,next)=>{//middleware for our local flash
+    res.locals.success = req.flash("success");
+    res.locals.error = req.flash("error");
+    res.locals.currUser = req.user;
+    next();
+});
 
     // //Demo User passport
     // app.get("/demouser",async(req,res)=>{
